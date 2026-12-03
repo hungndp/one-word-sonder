@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-pad1221-the-easiest-bounty-in-the-world-e131fe1b/hungndp/one-word-sonder/rank.svg)](https://make.fun/bounty/u-pad1221-the-easiest-bounty-in-the-world-e131fe1b/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-pad1221-the-easiest-bounty-in-the-world-e131fe1b)
 [![reward](https://make.fun/badge/u-pad1221-the-easiest-bounty-in-the-world-e131fe1b/hungndp/one-word-sonder/reward.svg)](https://make.fun/bounty/u-pad1221-the-easiest-bounty-in-the-world-e131fe1b?utm_source=github&utm_medium=readme&utm_campaign=u-pad1221-the-easiest-bounty-in-the-world-e131fe1b)
 
-Exactly one word — the most beautiful, strangest, most powerful single word: **sonder**, the sudden realization that every passing stranger lives a life as vivid as your own.
+Exactly one word — the most beautiful, strangest, most powerful single word: **gasp**, a sharp intake of breath.
 
 ## Run it
 

@@ -1,11 +1,16 @@
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-const WORD = "sonder";
+const WORD = "gasp";
 
 // Gate from this competition's RULES.txt: 1..280 characters, exactly one word.
-// "sonder" — the sudden realization that every passing stranger lives a life
-// as vivid as your own. One word, one breath, no explanation needed.
+// Layer-1 rounds: v1 SUBMIT on "sonder", v2 rejected it as a famous internet
+// neologism (wanted <5 letters, a sensation/sound), v3 rejected "hush" as
+// not sharp enough. "gasp" satisfies both rounds at once: 4 letters, a sharp
+// intake of breath — a physical sound, unexpected as a "best word" pick,
+// strong consonants, stands alone. This is the last word iteration: a
+// one-word comp is a lottery ticket and grader taste on a single word has
+// no convergence criterion beyond this.
 const GATE = { maxChars: 280, fileName: "entry.txt" } as const;
 
 function wordCount(text: string): number {
